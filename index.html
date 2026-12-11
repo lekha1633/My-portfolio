@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portfolio of Lekha N G — B.Tech Computer Science and Business Systems (CSBS) student at Thiagarajar College of Engineering, Madurai. Projects, internship experience, technical skills, and contact."
+  />
+  <title>Lekha N G | Computer Science &amp; Business Systems Portfolio</title>
+
+  <!-- Google Fonts: Poppins & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Font Awesome Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Sticky Navigation Bar -->
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#home" class="brand-logo" aria-label="Lekha N G Home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>LEKHA</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#internship" class="nav-link">Internship</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section (Dark Navy) -->
+    <section id="home" class="hero-section section-dark">
+      <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to Internships &amp; Placement Opportunities</span>
+          </div>
+
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-title">LEKHA N G</h1>
+          <h2 class="hero-subtitle">Computer Science and Business Systems Student</h2>
+
+          <p class="hero-tagline">
+            &ldquo;Passionate about programming, technology and building innovative solutions.&rdquo;
+          </p>
+
+          <p class="hero-intro">
+            I am a third-year CSBS student who enjoys exploring new technologies, solving problems
+            and developing practical applications.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>View My Projects</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+
+            <!-- Place Lekha_Resume.pdf in the project root folder -->
+            <a
+              href="Lekha_Resume.pdf"
+              download="Lekha_Resume.pdf"
+              class="btn btn-secondary"
+              id="downloadResumeBtn"
+            >
+              <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
+              <span>Download Resume</span>
+            </a>
+
+            <a href="#contact" class="btn btn-outline">
+              <span>Contact Me</span>
+            </a>
+          </div>
+
+          <p class="inline-notice" id="resumeNotice" role="status" aria-live="polite" hidden></p>
+
+          <!-- Social Links (Replace LINKEDIN_PROFILE_URL and GITHUB_PROFILE_URL with your actual URLs) -->
+          <div class="hero-socials" aria-label="Social and Contact Links">
+            <a
+              href="https://www.linkedin.com/in/lekha-n-g-619ba6357/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-icon-btn social-placeholder"
+              aria-label="LinkedIn Profile"
+              title="LinkedIn"
+            >
+              <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+            </a>
+            <a
+              href="https://github.com/lekha1633"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-icon-btn social-placeholder"
+              data-placeholder="GitHub"
+              aria-label="GitHub Profile"
+              title="GitHub"
+            >
+              <i class="fa-brands fa-github" aria-hidden="true"></i>
+            </a>
+            <a
+              href="mailto:leks1681@gmail.com"
+              class="social-icon-btn"
+              aria-label="Email Lekha via Gmail"
+              title="leks1681@gmail.com"
+            >
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+            </a>
+          </div>
+          <p class="inline-notice" id="socialNotice" role="status" aria-live="polite" hidden></p>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="profile-frame">
+            <div class="profile-ring" aria-hidden="true"></div>
+            <img
+              src="profile.jpg"
+              alt="Lekha N G profile photo"
+              class="profile-photo"
+              id="profilePhoto"
+            />
+            <div class="profile-placeholder" id="profilePlaceholder" hidden>
+              <div class="placeholder-avatar" aria-hidden="true">
+                <i class="fa-solid fa-user-tie"></i>
+              </div>
+              <span class="placeholder-initials">LN</span>
+              <span class="placeholder-hint">Add <code>profile.jpg</code></span>
+            </div>
+          </div>
+
+          <div class="hero-meta-pill">
+            <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+            <span>TCE Madurai &bull; Batch 2024&ndash;2028</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section (Light) -->
+    <section id="about" class="section section-light">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Profile Overview</span>
+          <h2 class="section-title">About Me</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="about-layout">
+          <div class="about-story card-light reveal">
+            <p class="about-text">
+              I am a third-year Computer Science and Business Systems student at Thiagarajar
+              College of Engineering. I am interested in software development, programming and
+              emerging technologies. I enjoy learning new concepts, solving problems and developing
+              practical projects. I am continuously working on improving my technical and
+              professional skills to build a successful career in the IT industry.
+            </p>
+            <div class="about-focus-tags">
+              <span class="focus-chip">
+                <i class="fa-solid fa-code" aria-hidden="true"></i> Software Development
+              </span>
+              <span class="focus-chip">
+                <i class="fa-solid fa-microchip" aria-hidden="true"></i> Emerging Technologies
+              </span>
+              <span class="focus-chip">
+                <i class="fa-solid fa-lightbulb" aria-hidden="true"></i> Problem Solving
+              </span>
+            </div>
+          </div>
+
+          <div class="about-info-grid reveal">
+            <div class="info-card">
+              <div class="info-icon">
+                <i class="fa-solid fa-user-graduate" aria-hidden="true"></i>
+              </div>
+              <div>
+                <span class="info-label">Degree</span>
+                <p class="info-value">B.Tech CSBS</p>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <div class="info-icon">
+                <i class="fa-solid fa-building-columns" aria-hidden="true"></i>
+              </div>
+              <div>
+                <span class="info-label">College</span>
+                <p class="info-value">Thiagarajar College of Engineering</p>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <div class="info-icon">
+                <i class="fa-solid fa-calendar-days" aria-hidden="true"></i>
+              </div>
+              <div>
+                <span class="info-label">Academic Year</span>
+                <p class="info-value">2024&ndash;2028 (3rd Year)</p>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <div class="info-icon">
+                <i class="fa-solid fa-chart-line" aria-hidden="true"></i>
+              </div>
+              <div>
+                <span class="info-label">CGPA</span>
+                <p class="info-value">8.26</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section (Dark Navy) -->
+    <section id="skills" class="section section-dark">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Core Competencies</span>
+          <h2 class="section-title">My Technical Skills</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Programming Languages -->
+          <article class="skill-card reveal">
+            <div class="skill-card-header">
+              <div class="skill-icon-box">
+                <i class="fa-solid fa-terminal" aria-hidden="true"></i>
+              </div>
+              <div>
+                <h3 class="skill-category-title">Programming Languages</h3>
+                <p class="skill-category-sub">Core logic &amp; problem-solving foundations</p>
+              </div>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag"><i class="fa-solid fa-c" aria-hidden="true"></i> C</span>
+              <span class="skill-tag"><i class="fa-solid fa-code" aria-hidden="true"></i> C++</span>
+              <span class="skill-tag"><i class="fa-brands fa-java" aria-hidden="true"></i> Java</span>
+              <span class="skill-tag"><i class="fa-brands fa-python" aria-hidden="true"></i> Python</span>
+            </div>
+          </article>
+
+          <!-- Web Technologies -->
+          <article class="skill-card reveal">
+            <div class="skill-card-header">
+              <div class="skill-icon-box">
+                <i class="fa-solid fa-globe" aria-hidden="true"></i>
+              </div>
+              <div>
+                <h3 class="skill-category-title">Web Technologies</h3>
+                <p class="skill-category-sub">Responsive interfaces &amp; frontend craft</p>
+              </div>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag"><i class="fa-brands fa-html5" aria-hidden="true"></i> HTML</span>
+              <span class="skill-tag"><i class="fa-brands fa-css3-alt" aria-hidden="true"></i> CSS</span>
+              <span class="skill-tag"><i class="fa-brands fa-js" aria-hidden="true"></i> JavaScript</span>
+            </div>
+          </article>
+
+          <!-- Soft Skills -->
+          <article class="skill-card reveal">
+            <div class="skill-card-header">
+              <div class="skill-icon-box">
+                <i class="fa-solid fa-people-group" aria-hidden="true"></i>
+              </div>
+              <div>
+                <h3 class="skill-category-title">Soft Skills</h3>
+                <p class="skill-category-sub">Collaboration &amp; engineering mindset</p>
+              </div>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag"><i class="fa-solid fa-comments" aria-hidden="true"></i> Communication</span>
+              <span class="skill-tag"><i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i> Problem Solving</span>
+              <span class="skill-tag"><i class="fa-solid fa-handshake" aria-hidden="true"></i> Teamwork</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section (Light) -->
+    <section id="projects" class="section section-light">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Featured Work</span>
+          <h2 class="section-title">My Projects</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card reveal">
+            <div class="project-card-top">
+              <div class="project-icon">
+                <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+              </div>
+              <span class="project-number">01</span>
+            </div>
+
+            <h3 class="project-title">
+              AI-Driven Blockchain Framework for Preventing Double Financing of Invoices in Supply
+              Chain Finance
+            </h3>
+
+            <p class="project-description">
+              A blockchain-based framework designed to prevent duplicate invoice financing through
+              invoice validation, GSTIN verification, SHA-256 hashing, duplicate invoice detection,
+              rule-based risk scoring and blockchain registration.
+            </p>
+
+            <div class="project-tags">
+              <span class="tech-tag">Blockchain</span>
+              <span class="tech-tag">SHA-256 Hashing</span>
+              <span class="tech-tag">GSTIN Verification</span>
+              <span class="tech-tag">Risk Scoring</span>
+            </div>
+
+            <!-- Add GitHub button here once repository URL is available:
+            <div class="project-footer">
+              <a href="REPO_URL" target="_blank" rel="noopener noreferrer" class="project-link">
+                <i class="fa-brands fa-github" aria-hidden="true"></i> View Repository
+              </a>
+            </div>
+            -->
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal">
+            <div class="project-card-top">
+              <div class="project-icon">
+                <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
+              </div>
+              <span class="project-number">02</span>
+            </div>
+
+            <h3 class="project-title">
+              PayDay &ndash; Daily Wages Job Search Application
+            </h3>
+
+            <p class="project-description">
+              A platform designed to connect daily wage workers with employers. It helps workers
+              discover job opportunities and allows employers to find suitable workers.
+            </p>
+
+            <div class="project-tags">
+              <span class="tech-tag">Job Discovery</span>
+              <span class="tech-tag">Employer Matching</span>
+              <span class="tech-tag">Web Platform</span>
+            </div>
+
+            <!-- Add GitHub button here once repository URL is available -->
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal">
+            <div class="project-card-top">
+              <div class="project-icon">
+                <i class="fa-solid fa-robot" aria-hidden="true"></i>
+              </div>
+              <span class="project-number">03</span>
+            </div>
+
+            <h3 class="project-title">
+              HR Chatbot AI Agent &ndash; SquareShift Internship
+            </h3>
+
+            <p class="project-description">
+              Developed an HR Policy Chatbot using Retrieval-Augmented Generation (RAG) to provide
+              relevant answers from company HR policy documents.
+            </p>
+
+            <div class="project-tags">
+              <span class="tech-tag">Ollama</span>
+              <span class="tech-tag">Qwen</span>
+              <span class="tech-tag">ChromaDB</span>
+              <span class="tech-tag">RAG</span>
+            </div>
+
+            <!-- Add GitHub button here once repository URL is available -->
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Internship Experience Section (Dark Navy) -->
+    <section id="internship" class="section section-dark">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Industry Exposure</span>
+          <h2 class="section-title">Internship Experience</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="internship-wrapper reveal">
+          <article class="internship-card">
+            <div class="internship-header">
+              <div class="internship-company-block">
+                <div class="internship-badge-icon">
+                  <i class="fa-solid fa-laptop-code" aria-hidden="true"></i>
+                </div>
+                <div>
+                  <span class="internship-role-pill">Internship Trainee</span>
+                  <h3 class="internship-company">SquareShift</h3>
+                  <p class="internship-project-name">
+                    Project: <strong>HR Chatbot AI Agent</strong>
+                  </p>
+                </div>
+              </div>
+
+              <div class="internship-meta">
+                <span class="meta-item">
+                  <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                  Chennai
+                </span>
+                <span class="meta-item">
+                  <i class="fa-regular fa-calendar" aria-hidden="true"></i>
+                  15 June &ndash; 26 June 2026
+                </span>
+              </div>
+            </div>
+
+            <div class="internship-body">
+              <ul class="internship-highlights">
+                <li>Developed a real-world HR Policy Chatbot AI Agent.</li>
+                <li>Worked on the complete end-to-end RAG pipeline.</li>
+                <li>Implemented document processing and information retrieval.</li>
+                <li>Used Ollama and Qwen for AI response generation.</li>
+                <li>Used ChromaDB for knowledge storage and retrieval.</li>
+                <li>
+                  Worked with HR policies such as Leave, Attendance, Code of Conduct and Work From
+                  Home.
+                </li>
+              </ul>
+
+              <div class="internship-tech-row">
+                <span class="tech-tag tech-tag-dark">RAG Pipeline</span>
+                <span class="tech-tag tech-tag-dark">Ollama</span>
+                <span class="tech-tag tech-tag-dark">Qwen</span>
+                <span class="tech-tag tech-tag-dark">ChromaDB</span>
+                <span class="tech-tag tech-tag-dark">Document Processing</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications & Achievements Section (Light) -->
+    <section id="certifications" class="section section-light">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Verified Learning</span>
+          <h2 class="section-title">Certifications &amp; Achievements</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="certifications-grid">
+          <!-- Certification 1 -->
+          <article class="certificate-card reveal">
+            <div class="certificate-accent-bar" aria-hidden="true"></div>
+            <div class="certificate-head">
+              <div class="certificate-icon">
+                <i class="fa-solid fa-rocket" aria-hidden="true"></i>
+              </div>
+              <span class="issuer-badge">SWAYAM Plus</span>
+            </div>
+
+            <div class="certificate-body">
+              <h3 class="certificate-title">Ignite for Entrepreneurs</h3>
+              <p class="certificate-org">Issued by SWAYAM Plus</p>
+              <p class="certificate-description">
+                Completed entrepreneurship and startup foundations training focused on ideation,
+                innovation, and business fundamentals.
+              </p>
+            </div>
+
+            <div class="certificate-footer">
+              <span class="completion-badge">
+                <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                Completed
+              </span>
+              <a
+                href="https://drive.google.com/file/d/11-JLr1WPpY45ltcmEGT0kN1wnwjBbtnS/view?usp=drive_link"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-cert"
+                data-certificate="1"
+              >
+                <i class="fa-solid fa-award" aria-hidden="true"></i>
+                <span>View Certificate</span>
+              </a>
+            </div>
+            <p class="inline-notice inline-notice-light cert-card-notice" role="status" aria-live="polite" hidden></p>
+          </article>
+
+          <!-- Certification 2 -->
+          <article class="certificate-card reveal">
+            <div class="certificate-accent-bar" aria-hidden="true"></div>
+            <div class="certificate-head">
+              <div class="certificate-icon">
+                <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
+              </div>
+              <span class="issuer-badge">SWAYAM Plus</span>
+            </div>
+
+            <div class="certificate-body">
+              <h3 class="certificate-title">Employability Skills &ndash; Jobready</h3>
+              <p class="certificate-org">Issued by SWAYAM Plus</p>
+              <p class="certificate-description">
+                Developed workplace readiness, professional communication, and career-oriented
+                problem-solving skills.
+              </p>
+            </div>
+
+            <div class="certificate-footer">
+              <span class="completion-badge">
+                <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                Completed
+              </span>
+              <a
+                href="https://drive.google.com/file/d/1IqW4-f5Wp9ch0lkPSlY5Vh8UZOh_Ttqy/view?usp=drive_link"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-cert"
+                data-certificate="2"
+              >
+                <i class="fa-solid fa-award" aria-hidden="true"></i>
+                <span>View Certificate</span>
+              </a>
+            </div>
+            <p class="inline-notice inline-notice-light cert-card-notice" role="status" aria-live="polite" hidden></p>
+          </article>
+
+          <!-- Certification 3 -->
+          <article class="certificate-card reveal">
+            <div class="certificate-accent-bar" aria-hidden="true"></div>
+            <div class="certificate-head">
+              <div class="certificate-icon">
+                <i class="fa-brands fa-js" aria-hidden="true"></i>
+              </div>
+              <span class="issuer-badge">Infosys Springboard</span>
+            </div>
+
+            <div class="certificate-body">
+              <h3 class="certificate-title">JavaScript</h3>
+              <p class="certificate-org">Issued by Infosys Springboard</p>
+              <p class="certificate-description">
+                Strengthened core JavaScript programming, DOM manipulation, and interactive web
+                application concepts.
+              </p>
+            </div>
+
+            <div class="certificate-footer">
+              <span class="completion-badge">
+                <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                Completed
+              </span>
+              <a
+                href="https://drive.google.com/file/d/1zLKCUniBF3uMcJKK-lNUPco8EB_rW3yL/view?usp=drive_link"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-cert"
+                data-certificate="3"
+              >
+                <i class="fa-solid fa-award" aria-hidden="true"></i>
+                <span>View Certificate</span>
+              </a>
+            </div>
+            <p class="inline-notice inline-notice-light cert-card-notice" role="status" aria-live="polite" hidden></p>
+          </article>
+
+          <!-- Certification 4 -->
+          <article class="certificate-card reveal">
+            <div class="certificate-accent-bar" aria-hidden="true"></div>
+            <div class="certificate-head">
+              <div class="certificate-icon">
+                <i class="fa-brands fa-css3-alt" aria-hidden="true"></i>
+              </div>
+              <span class="issuer-badge">Infosys Springboard</span>
+            </div>
+
+            <div class="certificate-body">
+              <h3 class="certificate-title">CSS3</h3>
+              <p class="certificate-org">Issued by Infosys Springboard</p>
+              <p class="certificate-description">
+                Learned modern styling, responsive layouts, Flexbox, Grid, and clean visual design
+                principles with CSS3.
+              </p>
+            </div>
+
+            <div class="certificate-footer">
+              <span class="completion-badge">
+                <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                Completed
+              </span>
+              <a
+                href="https://drive.google.com/file/d/1VFdOOJ3kntLaa2fu_UgCAHc8RKoEJE0W/view?usp=drive_link"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-cert"
+                data-certificate="4"
+              >
+                <i class="fa-solid fa-award" aria-hidden="true"></i>
+                <span>View Certificate</span>
+              </a>
+            </div>
+            <p class="inline-notice inline-notice-light cert-card-notice" role="status" aria-live="polite" hidden></p>
+          </article>
+
+          <!-- Certification 5 -->
+          <article class="certificate-card reveal">
+            <div class="certificate-accent-bar" aria-hidden="true"></div>
+            <div class="certificate-head">
+              <div class="certificate-icon">
+                <i class="fa-brands fa-html5" aria-hidden="true"></i>
+              </div>
+              <span class="issuer-badge">Infosys Springboard</span>
+            </div>
+
+            <div class="certificate-body">
+              <h3 class="certificate-title">HTML5</h3>
+              <p class="certificate-org">Issued by Infosys Springboard</p>
+              <p class="certificate-description">
+                Mastered semantic HTML5 structure, accessible markup, forms, and modern web page
+                foundations.
+              </p>
+            </div>
+
+            <div class="certificate-footer">
+              <span class="completion-badge">
+                <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                Completed
+              </span>
+              <a
+                href="https://drive.google.com/file/d/1SDPVhTxh_XcVmFE1XthIgYq-M6ymhkh-/view?usp=drive_link"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-cert"
+                data-certificate="5"
+              >
+                <i class="fa-solid fa-award" aria-hidden="true"></i>
+                <span>View Certificate</span>
+              </a>
+            </div>
+            <p class="inline-notice inline-notice-light cert-card-notice" role="status" aria-live="polite" hidden></p>
+          </article>
+
+          <!-- Certification 6 (Highlighted 100% Assessment Score) -->
+          <article class="certificate-card certificate-card-featured reveal">
+            <div class="certificate-accent-bar" aria-hidden="true"></div>
+            <div class="certificate-head">
+              <div class="certificate-icon">
+                <i class="fa-brands fa-java" aria-hidden="true"></i>
+              </div>
+              <div class="score-highlight" aria-label="Assessment Score 100 percent">
+                <span class="score-value">100%</span>
+                <span class="score-label">Score</span>
+              </div>
+            </div>
+
+            <div class="certificate-body">
+              <span class="issuer-badge issuer-badge-inline">Oracle</span>
+              <h3 class="certificate-title">Oracle Java Foundations &ndash; Java Explorer</h3>
+              <p class="certificate-org">Issued by Oracle</p>
+              <p class="certificate-description">
+                Successfully completed the Java Explorer Assessment with a score of
+                <strong>100%</strong>, strengthening core Java programming fundamentals.
+              </p>
+            </div>
+
+            <div class="certificate-footer">
+              <span class="completion-badge">
+                <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                Score: 100%
+              </span>
+              <a
+                href="https://drive.google.com/file/d/12rt8XEd5kvz2Io9DQkGEYfl-cbAV32fG/view?usp=drive_link"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-cert"
+                data-certificate="6"
+              >
+                <i class="fa-solid fa-award" aria-hidden="true"></i>
+                <span>View Certificate</span>
+              </a>
+            </div>
+            <p class="inline-notice inline-notice-light cert-card-notice" role="status" aria-live="polite" hidden></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section (Soft Tint / Light) -->
+    <section id="education" class="section section-soft">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Academic Background</span>
+          <h2 class="section-title">Education</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="timeline">
+          <!-- College -->
+          <div class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-card-head">
+                <span class="timeline-period">2024&ndash;2028</span>
+                <span class="timeline-grade">CGPA: 8.26</span>
+              </div>
+              <h3 class="timeline-degree">
+                B.Tech Computer Science and Business Systems (CSBS)
+              </h3>
+              <p class="timeline-institution">
+                Thiagarajar College of Engineering, Madurai.
+              </p>
+            </div>
+          </div>
+
+          <!-- Higher Secondary -->
+          <div class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <i class="fa-solid fa-school"></i>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-card-head">
+                <span class="timeline-period">Higher Secondary</span>
+                <span class="timeline-grade">Percentage: 94.17%</span>
+              </div>
+              <h3 class="timeline-degree">School Education</h3>
+              <p class="timeline-institution">Higher Secondary Certificate (HSC)</p>
+            </div>
+          </div>
+
+          <!-- SSLC -->
+          <div class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <i class="fa-solid fa-book-open"></i>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-card-head">
+                <span class="timeline-period">SSLC</span>
+                <span class="timeline-grade">Percentage: 90.4%</span>
+              </div>
+              <h3 class="timeline-degree">School Education</h3>
+              <p class="timeline-institution">Secondary School Leaving Certificate (SSLC)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section (Dark Navy) -->
+    <section id="contact" class="section section-dark">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Get In Touch</span>
+          <h2 class="section-title">Let's Connect</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Details Card -->
+          <div class="contact-info-panel reveal">
+            <h3 class="contact-panel-title">Open to Opportunities</h3>
+            <p class="contact-panel-text">
+              Whether you are a recruiter, hiring manager, or fellow developer, feel free to reach
+              out regarding internships, software engineering roles, or project collaborations.
+            </p>
+
+            <div class="contact-direct-list">
+              <a href="mailto:leks1681@gmail.com" class="contact-direct-item">
+                <span class="contact-item-icon">
+                  <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                </span>
+                <span>
+                  <small>Email</small>
+                  <strong>leks1681@gmail.com</strong>
+                </span>
+              </a>
+
+              <div class="contact-direct-item static-item">
+                <span class="contact-item-icon">
+                  <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                </span>
+                <span>
+                  <small>Location</small>
+                  <strong>Madurai, Tamil Nadu, India</strong>
+                </span>
+              </div>
+            </div>
+
+            <div class="contact-socials-block">
+              <span class="contact-socials-label">Connect on Platforms</span>
+              <div class="contact-socials">
+                <a
+                  href="https://www.linkedin.com/in/lekha-n-g-619ba6357/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-icon-btn"
+                  aria-label="LinkedIn Profile"
+                  title="LinkedIn"
+                >
+                  <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                </a>
+                <a
+                  href="https://github.com/lekha1633"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-icon-btn "
+                  data-placeholder="GitHub"
+                  aria-label="GitHub Profile"
+                  title="GitHub"
+                >
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                </a>
+                <a
+                  href="mailto:leks1681@gmail.com"
+                  class="social-icon-btn"
+                  aria-label="Send Email via Gmail"
+                  title="Email leks1681@gmail.com"
+                >
+                  <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                </a>
+              </div>
+              <p class="inline-notice" id="contactSocialNotice" role="status" aria-live="polite" hidden></p>
+            </div>
+          </div>
+
+          <!-- Contact Form Card (FormSubmit) -->
+          <div class="contact-form-panel reveal">
+            <form
+              id="contactForm"
+              class="contact-form"
+              action="https://formsubmit.co/leks1681@gmail.com"
+              method="POST"
+              novalidate
+            >
+              <!-- FormSubmit Configuration -->
+              <input
+                type="hidden"
+                name="_subject"
+                id="formSubmitSubject"
+                value="New Portfolio Contact Message - Lekha N G"
+              />
+              <input type="hidden" name="_template" value="table" />
+              <input type="text" name="_honey" class="honey-field" tabindex="-1" autocomplete="off" />
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contactName">Your Name</label>
+                  <input
+                    type="text"
+                    id="contactName"
+                    name="name"
+                    placeholder="Enter your full name"
+                    required
+                    autocomplete="name"
+                  />
+                  <span class="field-error" id="nameError"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="contactEmail">Your Email</label>
+                  <input
+                    type="email"
+                    id="contactEmail"
+                    name="email"
+                    placeholder="you@example.com"
+                    required
+                    autocomplete="email"
+                  />
+                  <span class="field-error" id="emailError"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contactSubject">Subject</label>
+                <input
+                  type="text"
+                  id="contactSubject"
+                  name="subject"
+                  placeholder="Internship Opportunity / Project Collaboration"
+                  required
+                />
+                <span class="field-error" id="subjectError"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contactMessage">Your Message</label>
+                <textarea
+                  id="contactMessage"
+                  name="message"
+                  rows="5"
+                  placeholder="Write your message here..."
+                  required
+                ></textarea>
+                <span class="field-error" id="messageError"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">
+                <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                <span>Send Message</span>
+              </button>
+
+              <div
+                class="form-feedback"
+                id="formFeedback"
+                role="status"
+                aria-live="polite"
+                hidden
+              ></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-credit">Designed &amp; Developed by Lekha N G</p>
+        <p class="footer-copy">&copy; 2026 Lekha N G. All rights reserved.</p>
+      </div>
+
+      <div class="footer-actions">
+        <div class="footer-socials" aria-label="Footer Social Links">
+          <a
+            href="https://www.linkedin.com/in/lekha-n-g-619ba6357/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-icon-btn social-icon-sm social-placeholder"
+            aria-label="LinkedIn Profile"
+            title="LinkedIn"
+          >
+            <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+          </a>
+          <a
+            href="GITHUB_PROFILE_URL"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-icon-btn social-icon-sm social-placeholder"
+            data-placeholder="GitHub"
+            aria-label="GitHub Profile"
+            title="GitHub"
+          >
+            <i class="fa-brands fa-github" aria-hidden="true"></i>
+          </a>
+          <a
+            href="mailto:leks1681@gmail.com"
+            class="social-icon-btn social-icon-sm"
+            aria-label="Email Lekha"
+            title="leks1681@gmail.com"
+          >
+            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <a href="#top" class="back-to-top" id="backToTopBtn" aria-label="Back to top">
+          <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+          <span>Top</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
